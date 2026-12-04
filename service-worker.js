@@ -1,4 +1,4 @@
-const CACHE = 'mpp-v6';
+const CACHE = 'mpp-v7';
 const FILES = ['./', './index.html', './style.css', './app.js', './manifest.json', './projects.jpg', './budget.jpg', './workshop.jpg', './process.jpg',
   './board.jpg', './wood.jpg', './icon-180.png', './icon-192.png', './icon-512.png'];
 
